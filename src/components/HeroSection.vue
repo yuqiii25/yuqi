@@ -1,12 +1,11 @@
 <template>
   <header class="hero"><div class="wrap">
     <div>
-      <span class="pill"><i></i>Open to internships</span>
-      <h1>Hi, I'm Yu Qi. <span>I turn messy processes into simple systems.</span></h1>
+      <h1>Hi, I'm Yu Qi. <span>I like making messy processes simpler.</span></h1>
       <p>Information Systems student at Singapore Management University, with a business and FinTech background and a 6-month internship at Oracle.</p>
       <div class="ctas"><a class="btn dark" href="#work">See my work</a><a class="btn" href="#contact">Contact me</a></div>
     </div>
-    <div class="fan" aria-hidden="true"><img src="img/idp1.jpg" alt=""><img src="img/mda1.jpg" alt=""><img src="img/kl1.jpg" alt=""></div>
+    <div class="fan" aria-hidden="true"><img src="img/idp1.jpg" alt=""><img src="img/kl1.jpg" alt=""><img src="img/bp1.jpg" alt=""></div>
   </div></header>
 </template>
 
@@ -25,4 +24,18 @@
 .fan:hover img:nth-child(1){transform:rotate(-8deg) translateY(-6px)}
 .fan:hover img:nth-child(2){transform:rotate(7deg) translateY(-6px)}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.fan{max-width:520px;width:100%}}
+.fan img.phone {
+  height: 100%;
+  width: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  left: 50%;
+  top: 0;
+  bottom: auto;
+  transform: translateX(-50%);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  filter: drop-shadow(0 16px 24px rgb(0 0 0 / 0.25));
+}
 </style>

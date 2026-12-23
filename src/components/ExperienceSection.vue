@@ -5,7 +5,7 @@
       <div><span class="logo-o">O</span><h2>Oracle Singapore</h2><div class="meta">Services Delivery Support Intern<br>Sep 2024 – Feb 2025</div></div>
       <div>
         <h3>Led the build of an internal approval system</h3>
-        <p class="mute">The team tracked delivery cost approvals over email, so requests were easy to lose and hard to follow up. As project manager, I worked with one teammate to replace it with a system in Oracle APEX.</p>
+        <p class="mute">The team tracked delivery cost approvals over email, which made requests easy to lose and hard to follow up. As project manager, I worked with a teammate to move the process into a system built on Oracle APEX.</p>
         <ul class="ticks">
           <li>Gathered requirements and wrote the Project Initiation Document</li>
           <li>Designed the workflow, wireframes and database, with checks and a full change history</li>

@@ -1,5 +1,5 @@
 <template>
-  <footer><div class="wrap"><span>© 2026 Ng Yu Qi</span><span>Made in Singapore</span></div></footer>
+  <footer><div class="wrap"><span>© 2026 Ng Yu Qi</span></div></footer>
 </template>
 
 <style scoped>

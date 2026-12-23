@@ -16,7 +16,7 @@ const lightbox = ref(null)
     <header class="ph">
       <div>
         <a class="back" href="#work">← All projects</a><br>
-        <span class="chip">{{ project.m }}, SMU</span>
+        <span class="chip">{{ project.m }}</span>
         <h1>{{ project.t }}</h1>
         <p class="lead">{{ project.sum }}</p>
         <div class="meta"><span>{{ project.team }}</span><span>{{ project.role }}</span></div>
@@ -121,4 +121,12 @@ const lightbox = ref(null)
 .cols h2.links{margin-top:24px}
 .gal h2{margin-bottom:22px}
 .next a.right{text-align:right}
+.cols { grid-template-columns: minmax(0, 1fr); }
+.cols .stack {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: stretch;
+}
+@media (max-width: 820px) {
+  .cols .stack { grid-template-columns: minmax(0, 1fr); }
+}
 </style>

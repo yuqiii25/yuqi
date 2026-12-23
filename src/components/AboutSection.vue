@@ -4,13 +4,13 @@
     <div class="ab">
       <div class="card">
         <h2>A bit about me</h2>
-        <p>I'm in my first year of Information Systems at SMU, after three years in Business &amp; Financial Technology at Nanyang Polytechnic. I care as much about why a process exists as about the system that supports it.</p>
-        <p>I enjoy talking to the people involved, finding where things get stuck, and building or designing something that makes their day easier. Outside class, I've done community service in Hainan, China, and led a virtual exchange with students in Beijing.</p>
+        <p>I'm a second-year Information Systems student at SMU, with a background in Business &amp; Financial Technology from Nanyang Polytechnic. I like understanding why a process exists and how it could work better.</p>
+        <p>I enjoy working out where things get stuck and designing simpler ways to get them done. Outside of class, I've done community service in Hainan, China, and led a virtual exchange with students in Beijing.</p>
         <div class="facts"><div><strong>Oracle</strong><span>6-month internship</span></div><div><strong>Director's List</strong><span>NYP, twice</span></div><div><strong>4 projects</strong><span>Web, UX, process, data</span></div></div>
       </div>
       <div class="card sk">
-        <div><h3>Technical</h3><ul class="chips"><li>Python</li><li>HTML, CSS, JS</li><li>Vue.js</li><li>MySQL</li><li>Oracle APEX</li></ul></div>
         <div><h3>Business and data</h3><ul class="chips"><li>BPMN</li><li>Process simulation</li><li>Excel &amp; Solver</li><li>Forecasting</li><li>Tableau</li></ul></div>
+        <div><h3>Technical</h3><ul class="chips"><li>Python</li><li>HTML, CSS, JS</li><li>Vue.js</li><li>MySQL</li><li>Oracle APEX</li></ul></div>
         <div><h3>Design</h3><ul class="chips"><li>User research</li><li>Wireframing</li><li>Prototyping</li><li>A/B testing</li></ul></div>
         <div><h3>Ways of working</h3><ul class="chips"><li>Teamwork</li><li>Project management</li><li>Problem-solving</li></ul></div>
       </div>
