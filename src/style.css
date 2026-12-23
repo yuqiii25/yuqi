@@ -1,0 +1,25 @@
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f8,#111317);--card:light-dark(#ffffff,#1a1d22);--ink:light-dark(#17181c,#eceef2);--mute:light-dark(#6b7080,#9aa0ad);--line:light-dark(#e7e9ee,#2a2e35);--sh:light-dark(0 1px 2px #1b1f2a0d,0 12px 32px -12px #1b1f2a26,0 1px 2px #0006,0 16px 40px -16px #000c);--tint:light-dark(#ffffff,#1a1d22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px)}
+p{margin:0 0 14px;max-width:64ch}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(32px,5vw,64px)}
+.card{background:var(--card);border-radius:12px;box-shadow:var(--sh)}
+.mute{color:var(--mute)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:8px;padding:6px 14px;font-size:14px;font-weight:600;background:var(--card);box-shadow:var(--sh)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:10px;font:700 15.5px Manrope,sans-serif;border:0;cursor:pointer;background:var(--card);color:var(--ink);box-shadow:var(--sh);transition:transform .2s}
+.btn.dark{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-2px)}
+.sh{font-size:14px;font-weight:700;color:var(--mute);margin-bottom:14px;display:block}
+a:focus-visible,button:focus-visible{outline:3px solid #6c8cff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* shared tags */
+.chip{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:4px 12px;background:color-mix(in srgb,var(--pc) 14%,var(--tint));color:color-mix(in srgb,var(--pc) 80%,var(--ink))}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{background:var(--bg);border-radius:6px;padding:6px 14px;font-size:14px;font-weight:600}
